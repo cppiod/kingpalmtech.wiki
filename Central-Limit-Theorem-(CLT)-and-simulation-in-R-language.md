@@ -80,5 +80,4 @@ CLT(sample(1:6, 100000, replace=T), color = colors_list[7])
 CLT(sample(0:1, 100000, replace=T), color = colors_list[8])
 
 ```
-
-![alt](url)
+You can [run](https://rdrr.io/snippets/) the snippet to see the output. 
