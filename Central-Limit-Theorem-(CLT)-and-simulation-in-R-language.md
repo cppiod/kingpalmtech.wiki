@@ -1,6 +1,12 @@
 Clear explaination can be found here: 
 [Central Limit Theorem in Statistics](https://www.geeksforgeeks.org/maths/central-limit-theorem/)
 
+One of the most basic principles in statistics, the Central Limit Theorem (CLT) describes how the sample mean distribution changes with increasing sample size.
+
+>If the sample is sufficiently large (usually n > 30), then the sample means' distribution will be normally distributed regardless of the underlying population distribution, whether it is normal, skewed, or otherwise.  
+
+![central limit theorem](https://media.geeksforgeeks.org/wp-content/uploads/20250704152400927981/central_limit_theorem.webp)
+
 Here is a R snippet to simulate the CLT:
 
 ```R
