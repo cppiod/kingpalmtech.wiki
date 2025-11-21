@@ -3,7 +3,7 @@ Clear explaination can be found here:
 
 Here is a R snippet to simulate the CLT:
 
-```
+```R
 CLT = function(x, color = "skyblue") {
   
   # 設定 2*2 的四格繪圖面板
@@ -80,3 +80,5 @@ CLT(sample(1:6, 100000, replace=T), color = colors_list[7])
 CLT(sample(0:1, 100000, replace=T), color = colors_list[8])
 
 ```
+
+![alt](url)
